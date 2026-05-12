@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "category": "Pome",
+    "color": "Red",
+    "calories_per_100g": 52
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "category": "Berry",
+    "color": "Yellow",
+    "calories_per_100g": 89
+  },
+  {
+    "id": 3,
+    "name": "Mango",
+    "category": "Drupe",
+    "color": "Orange",
+    "calories_per_100g": 60
+  },
+  {
+    "id": 4,
+    "name": "Grapes",
+    "category": "Berry",
+    "color": "Green",
+    "calories_per_100g": 69
+  },
+  {
+    "id": 5,
+    "name": "Orange",
+    "category": "Citrus",
+    "color": "Orange",
+    "calories_per_100g": 47
+  },
+  {
+    "id": 6,
+    "name": "Strawberry",
+    "category": "Aggregate",
+    "color": "Red",
+    "calories_per_100g": 32
+  }
+]

@@ -1,0 +1,628 @@
+/* body {
+    font-family: 'Courier New';
+    font-size: 2em;
+    text-align: center;
+} */
+
+
+/* For the increment and decrement and reset buttons */
+/* #count {
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: 'Courier New';
+}
+
+#btncontainer {
+    text-align: center;
+}
+
+.buttons {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: aqua;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.buttons:hover {
+    background-color: rgb(3, 108, 108);
+}
+
+/* For the random number generation */
+/* #RandButton {
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+}
+
+.myLabels {
+    font-size: 3em;
+} */
+
+
+/* For the checked property */
+/* #mySubmit111 {
+    font-size: 1em;
+} */
+
+
+/* Temperature Program */
+/* #Temperature {
+    color: rgb(49, 172, 239);
+}
+
+#temperatureForm {
+    background-color: hsl(0, 15%, 51%);
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px 0.3;
+}
+
+#textBox {
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px, solid rgb(157, 115, 115);
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 15px;
+    background-color: hsl(0, 100%, 35%);
+    font-size: 1.5em;
+    border: none;
+    padding: 10px, 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsl(0, 100%, 25%);
+}
+
+#result {
+    font-size: 1.5em;
+    font-weight: bold;
+} */
+
+/* For the dice Game */
+/* #container {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+button {
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(240, 61%, 53%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsl(240, 57%, 40%);
+}
+
+button:active {
+    background-color: hsl(240, 66%, 70%);
+}
+
+input {
+    font-size: 2rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+} */
+
+
+/* For the Digital Clock */
+/* body {
+    margin: 0;
+    background-image: url(ghodaGhodi.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#clock-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+#clock {
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: wheat;
+    backdrop-filter: blur(3px);
+} */
+
+
+/* For the Stop Watch */
+/* body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: wheat;
+}
+
+#stopWatchH1 {
+    font-size: 4rem;
+    font-family: "Arial", sans-serif;
+    color: hsl(0, 12%, 45%);
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 5px, solid;
+    border-radius: 50px;
+    padding: 30px;
+    background-color: hsl(39, 77%, 90%)
+}
+
+#display {
+    font-size: 5rem;
+    font-family: monospace;
+    font-weight: bold;
+    color: hsl(38, 87%, 27%);
+    text-shadow: 2px, 2px 2px hsl(0, 0%, 0%, 0.7);
+    margin-bottom: 25px;
+}
+
+#controls button {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px, 20px;
+    margin: 5px;
+    min-width: 125px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.5s ease;
+}
+
+#stratBtn {
+    background-color: hsl(120, 100%, 40%);
+}
+
+#stratBtn:hover {
+    background-color: hsl(120, 100%, 30%);
+}
+
+#stopBtn {
+    background-color: hsl(10, 90%, 40%);
+}
+
+#stopBtn:hover {
+    background-color: hsl(10, 90%, 30%);
+}
+
+#resetBtn {
+    background-color: hsla(205, 90%, 60%);
+}
+
+#resetBtn:hover {
+    background-color: hsla(205, 90%, 50%);
+} */
+
+/* Calculator Program */
+/* body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 95%);
+}
+
+#calculator {
+    font-family: "Arial", sans-serif;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+}
+
+#display {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: hsl(0, 0%, 30%);
+    color: white;
+}
+
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px;
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: hsl(0, 0%, 40%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsl(0, 0%, 50%);
+}
+
+button:active {
+    background-color: hsl(0, 0%, 60%);
+}
+
+.operator-btn {
+    background-color: hsl(35, 100%, 55%);
+}
+
+.operator-btn:hover {
+    background-color: hsl(35, 78%, 65%);
+}
+
+.operator-btn:active {
+    background-color: hsl(35, 100%, 75%);
+} */
+
+/* ------ How to change and add the html element using js? ------*/
+/* Example 1 */
+/* .box {
+    border: 3px solid;
+    width: 100%;
+    height: 125px;
+} */
+
+/* Example 2 */
+/* #Madhesh_Pardesh_Districts {
+    border: 3px solid;
+    font-size: 1.2rem;
+} */
+
+/* ---------- Event listeners ------------ */
+/* #myBox {
+    background-color: lightgreen;
+    width: 300px;
+    height: 300px;
+    font-size: 4.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border-radius: 1.5rem;
+}
+
+#myRectangle {
+    background-color: lightblue;
+    width: 400px;
+    height: 200px;
+    font-size: 4.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border-radius: 1.2rem;
+}
+
+#mybutton {
+    font-size: 3rem;
+    border-radius: 1.3rem;
+} */
+
+/* #box {
+    background-color: lightsalmon;
+    width: 200px;
+    height: 200px;
+    font-size: 7.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+} */
+
+/* Hide a image */
+/* #hidebtn {
+    font-size: 2rem;
+    background-color: lightpink;
+    border-radius: 0.5rem;
+} */
+
+/* For the NodeList */
+/* .btns {
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    background-color: hsl(205, 100%, 60%);
+    color: white;
+} */
+
+
+/* For the class List */
+/* #classButton {
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 2rem;
+    padding: 10px 15px;
+}
+
+.enabled {
+    background-color: hsl(195, 53%, 79%);
+    columns: hsl(0, 0%, 100%);
+}
+
+.hover {
+    box-shadow: 0 0 10px hsla(0, 0%, 0%, 0.2);
+    font-weight: bold;
+}
+
+.disabled {
+    background-color: hsla(51, 100%, 50%);
+    color: hsl(51, 100%, 80%);
+} */
+
+/* challenge Round   */
+/* .myButtons {
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 2rem;
+    padding: 10px 15px;
+}
+
+.enabled {
+    background-color: hsl(195, 53%, 79%);
+    color: hsl(0, 0%, 100%);
+}
+
+.hover {
+    box-shadow: 0 0 10px hsla(0, 0%, 0%, 0.2);
+    font-weight: bold;
+}
+
+.disabled {
+    background-color: hsla(51, 100%, 50%);
+    color: hsl(51, 100%, 80%);
+} */
+
+/* Game Rock-Paper-Scissor */
+/* body {
+    font-family: "sans-serif", Arial;
+    font-weight: bold;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: hsl(0, 0%, 20%);
+}
+
+.choices {
+    margin-bottom: 30px;
+}
+
+.choices button {
+    font-size: 7.5rem;
+    min-width: 160px;
+    margin: 0 10px;
+    border-radius: 250px;
+    background-color: hsl(180, 100%, 50%);
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+.choices button:hover {
+    background-color: hsl(180, 100%, 40%);
+}
+
+#playerDisplay,
+#computerDisplay {
+    font-size: 2.5rem;
+}
+
+#resultDisplay {
+    font-size: 5rem;
+    margin: 30px 0;
+}
+
+.scoreDisplay {
+    font-size: 2rem;
+
+}
+
+.greenText,
+#playerScoredDisplay {
+    color: hsl(130, 84%, 54%)
+}
+
+.redText,
+#computerScoredDisplay {
+    color: hsl(0, 84%, 60%);
+} */
+
+
+/* Image Slider program */
+/* .slide {
+    width: 1366px;
+    height: 866px;
+    object-fit: cover;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider img {
+    width: 100%;
+    display: none;
+    align-items: center;
+}
+
+img.displaySlide {
+    display: block;
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+.slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 10px 15px;
+    font-size: 2rem;
+    background-color: hsla(0, 0%, 0%, 0.398);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+@keyframes fade {
+    from {
+        opacity: .5;
+    }
+
+    to {
+        opacity: 1;
+    }
+} */
+
+/* For the weather application */
+body {
+    font-family: "Arial", sans-serif;
+    background-color: rgba(242, 242, 242, 0.368);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.weatherForm {
+    margin: 20px;
+}
+
+.cityInput {
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid hsla(0, 0%, 20%, 0.303);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: hsl(120, 100%, 25%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: hsl(120, 100%, 25%);
+}
+
+.card {
+    background: linear-gradient(180deg, hsl(210, 100%, 75%), hsl(40, 100%, 75%));
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px hsl(0, 0%, 0%, 0.5);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+.cityDisplay,
+.tempDisplay {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.318);
+    margin-bottom: 25px;
+}
+
+.humidityDisplay {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.descDisplay {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.weatherEmoji {
+    margin: 0;
+    font-size: 7.5rem;
+}
+
+.errorDisplay {
+    font-size: 2rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.75);
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Nikita",
+    "age": "22",
+    "address": "Lokhandwala",
+    "isEmployed": "true"
+  },
+  {
+    "name": "Namrata",
+    "age": "21",
+    "address": "chandani chowk",
+    "isEmployed": "false"
+  },
+  {
+    "name": "bibek",
+    "age": "24",
+    "address": "Biren Bajar",
+    "isEmployed": "true"
+  },
+  {
+    "name": "Nobita",
+    "age": "Unknown",
+    "address": "japan",
+    "isEmployed": "false"
+  }
+]
