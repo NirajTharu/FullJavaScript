@@ -2948,7 +2948,6 @@ condition ? codeifTrue : codeIfFalse;
 const weatherForm = document.querySelector(".weatherForm");
 const cityInput = document.querySelector(".cityInput");
 const card = document.querySelector(".card");
-const apikey = "ca7464c1a20304a92249f9fc59b98544";
 
 weatherForm.addEventListener("submit", async (event) => {
   event.preventDefault();
